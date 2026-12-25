@@ -8,12 +8,15 @@ mod db;
 mod ears;
 mod error;
 mod export;
+mod fetched;
 mod input;
+mod media;
 #[cfg(test)]
 mod tests;
 mod sound;
 mod speech_kit;
 mod ui;
+mod uploads;
 mod voice;
 mod web;
 
